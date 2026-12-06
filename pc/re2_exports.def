@@ -1,0 +1,308 @@
+EXPORTS
+  AIInit
+  AIInitDMA
+  AIRegisterDMACallback
+  AIReset
+  AISetDSPSampleRate
+  AIStartDMA
+  ARGetSize
+  ARInit
+  ARQInit
+  ARQPostRequest
+  ARQReset
+  BG_ADR DATA
+  CARDCheckAsync
+  CARDClose
+  CARDCreateAsync
+  CARDDeleteAsync
+  CARDFormatAsync
+  CARDFreeBlocks
+  CARDGetEncoding
+  CARDGetMemSize
+  CARDGetResultCode
+  CARDGetSectorSize
+  CARDGetStatus
+  CARDMountAsync
+  CARDOpen
+  CARDProbe
+  CARDReadAsync
+  CARDSetStatusAsync
+  CARDUnmount
+  CARDWriteAsync
+  C_MTXLookAt
+  C_MTXOrtho
+  C_MTXPerspective
+  Config_data DATA
+  DCFlushRange
+  DCFlushRangeNoSync
+  DCStoreRange
+  DVDCancel
+  DVDCheckDisk
+  DVDClose
+  DVDConvertPathToEntrynum
+  DVDGetCommandBlockStatus
+  DVDGetDriveStatus
+  DVDGetTransferredSize
+  DVDOpen
+  DVDOpenDir
+  DVDReadAsyncPrio
+  DVDReadDir
+  DVDReadPrio
+  Disp_work DATA
+  Fade_mode DATA
+  Fade_rtn DATA
+  Fade_time DATA
+  Free_work_buf DATA
+  G DATA
+  GXBegin
+  GXClearVtxDesc
+  GXCopyTex
+  GXFlush
+  GXGetProjectionv
+  GXGetScissor
+  GXGetTexBufferSize
+  GXGetViewportv
+  GXInitLightAttn
+  GXInitLightColor
+  GXInitLightPos
+  GXInitTexObj
+  GXInitTexObjCI
+  GXInitTexObjLOD
+  GXInitTlutObj
+  GXInvalidateTexAll
+  GXInvalidateVtxCache
+  GXLoadLightObjImm
+  GXLoadNrmMtxImm
+  GXLoadPosMtxImm
+  GXLoadTexMtxImm
+  GXLoadTexObj
+  GXLoadTlut
+  GXNtsc240Ds DATA
+  GXNtsc480Int DATA
+  GXNtsc480IntAa DATA
+  GXNtsc480IntDf DATA
+  GXPixModeSync
+  GXProject
+  GXSetAlphaCompare
+  GXSetAlphaUpdate
+  GXSetArray
+  GXSetBlendMode
+  GXSetChanAmbColor
+  GXSetChanCtrl
+  GXSetChanMatColor
+  GXSetColorUpdate
+  GXSetCopyFilter
+  GXSetCullMode
+  GXSetCurrentMtx
+  GXSetLineWidth
+  GXSetNumChans
+  GXSetNumTevStages
+  GXSetNumTexGens
+  GXSetPointSize
+  GXSetProjection
+  GXSetScissor
+  GXSetTevAlphaIn
+  GXSetTevAlphaOp
+  GXSetTevColor
+  GXSetTevColorIn
+  GXSetTevColorOp
+  GXSetTevDirect
+  GXSetTevOp
+  GXSetTevOrder
+  GXSetTevSwapMode
+  GXSetTevSwapModeTable
+  GXSetTexCoordGen2
+  GXSetTexCopyDst
+  GXSetTexCopySrc
+  GXSetViewport
+  GXSetViewportJitter
+  GXSetVtxAttrFmt
+  GXSetVtxDesc
+  GXSetZCompLoc
+  GXSetZMode
+  Gxt_clut_x DATA
+  Gxt_clut_y DATA
+  Gxt_list_buf DATA
+  Gxt_page_tbl DATA
+  Gxt_pix_shift_tbl DATA
+  Gxt_tex_id DATA
+  HSD_CObjAlloc
+  HSD_CObjEndCurrent
+  HSD_CObjGetCurrent
+  HSD_CObjGetScissor
+  HSD_CObjGetViewingMtx
+  HSD_CObjGetViewportf
+  HSD_CObjSetCurrent
+  HSD_CObjSetEyePosition
+  HSD_CObjSetFar
+  HSD_CObjSetFlags
+  HSD_CObjSetInterest
+  HSD_CObjSetNear
+  HSD_CObjSetOrtho
+  HSD_CObjSetProjectionType
+  HSD_CObjSetRoll
+  HSD_CObjSetScissorx4
+  HSD_CObjSetViewportfx4
+  HSD_ClearVtxDesc
+  HSD_DebugDispAddFunc
+  HSD_DebugDispDraw
+  HSD_DebugDispRemoveFunc
+  HSD_DebugPerfGetItems
+  HSD_DebugPerfSetDisp
+  HSD_DebugPerfUpdate
+  HSD_GetHeap
+  HSD_GetMemReport
+  HSD_Init_803755A8
+  HSD_LeakCheck
+  HSD_ObjAllocGetFreeSize
+  HSD_ObjAllocGetTotalSize
+  HSD_ObjAllocGetUsedSize
+  HSD_ObjDumpStat
+  HSD_ObjGetHeapInfo
+  HSD_ObjGetHeapRemain
+  HSD_PadCopyStatus DATA
+  HSD_PadFlushQueue
+  HSD_PadGetRawQueueCount
+  HSD_PadLibData DATA
+  HSD_PadMasterStatus DATA
+  HSD_PadRenewCopyStatus
+  HSD_PadRenewMasterStatus
+  HSD_PadRenewRawStatus
+  HSD_PadReset
+  HSD_PadRumbleOffN
+  HSD_PadRumbleOn
+  HSD_PadRumbleRemoveAll
+  HSD_PerfInitStat
+  HSD_PerfSetCPUTime
+  HSD_PerfSetDrawTime
+  HSD_PerfSetStartTime
+  HSD_PerfSetTotalTime
+  HSD_RandMax DATA
+  HSD_RandSeedPtr DATA
+  HSD_SetupRenderMode
+  HSD_StartRender
+  HSD_StateInvalidate
+  HSD_StateSetLineWidth
+  HSD_StateSetPointSize
+  HSD_VICopyXFBAsync
+  HSD_VIData DATA
+  HSD_VIGetEFBDrawEnable
+  HSD_VISetBlack
+  HSD_VISetConfigure
+  HSD_VISetEFBDrawDone
+  HSD_VISetUserPostRetraceCallback
+  HSD_VISetUserPreRetraceCallback
+  HSD_VISetXFBDrawDone
+  HVQM4AudioBuffSize
+  HVQM4AudioClose
+  HVQM4AudioDecode
+  HVQM4AudioOpen
+  HVQM4BuffSize
+  HVQM4DecodeBpic
+  HVQM4DecodeIpic
+  HVQM4DecodePpic
+  HVQM4InitDecoder
+  HVQM4InitSeqObj
+  HVQM4SetBuffer
+  HVQM4Version DATA
+  MTXRotRad
+  Main DATA
+  OSAllocFromHeap
+  OSCheckHeap
+  OSCreateThread
+  OSDisableInterrupts
+  OSFreeToHeap
+  OSGetFontEncode
+  OSGetFontTexel
+  OSGetFontTexture
+  OSGetFontWidth
+  OSGetResetButtonState
+  OSGetSoundMode
+  OSGetStackPointer
+  OSGetTick
+  OSGetTime
+  OSInitFont
+  OSIsThreadTerminated
+  OSJoinThread
+  OSLoadFont
+  OSPanic
+  OSReport
+  OSResetSystem
+  OSRestoreInterrupts
+  OSResumeThread
+  OSSetSoundMode
+  OSTicksToCalendarTime
+  PSMTXConcat
+  PSMTXCopy
+  PSMTXIdentity
+  PSMTXInverse
+  PSMTXMultVec
+  PSMTXMultVecSR
+  PSMTXScale
+  PSMTXTrans
+  PSMTXTranspose
+  PSVECAdd
+  PSVECDistance
+  PSVECMag
+  PSVECScale
+  Pad_status DATA
+  Pad_status_all DATA
+  Pl_data_buf DATA
+  Snd_work DATA
+  Sys_conf DATA
+  Sys_heap DATA
+  Sys_task_list DATA
+  Sys_work DATA
+  VIGetNextField
+  VIGetRetraceCount
+  VIGetTvFormat
+  VISetBlack
+  VIWaitForRetrace
+  __OSCurrHeap DATA
+  __abs
+  __assert
+  __fabs
+  __frsqrte
+  gx_wg_f32
+  gx_wg_s16
+  gx_wg_s8
+  gx_wg_u16
+  gx_wg_u32
+  gx_wg_u8
+  hmw DATA
+  hsdDumpClassStat
+  pAtan_tbl DATA
+  pGxt_list DATA
+  pGxt_page_buf DATA
+  pGxt_tex DATA
+  pGxt_tlut DATA
+  pGxt_tlut_buf DATA
+  pSin_tbl DATA
+  pc_cheat_ribbons DATA
+  pc_log
+  pc_no_movies DATA
+  pc_sleep
+  seed DATA
+  sndFXCheck
+  sndFXCtrl
+  sndFXCtrl14
+  sndFXKeyOff
+  sndFXStartEx
+  sndInit
+  sndMasterVolume
+  sndOutputMode
+  sndPopGroup
+  sndPushGroup
+  sndQuit
+  sndSetSampleDataUploadCallback
+  sndStreamARAMUpdate
+  sndStreamActivate
+  sndStreamAllocEx
+  sndStreamAllocLength
+  sndStreamDeactivate
+  sndStreamFree
+  sndStreamFrq
+  sndStreamMixParameter
+  sndStreamMixParameterEx
+  sndVolume
+  sqrt

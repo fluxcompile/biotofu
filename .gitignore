@@ -1,0 +1,25 @@
+# Build output
+/build/
+
+# Downloaded toolchain and SDL3 (see README.md)
+/tools/dl/
+/tools/toolchain/
+/tools/sdl3/
+
+# Game data, never commit
+*.iso
+*.gcm
+*.rvz
+*.ciso
+*.dol
+*.rel
+*.adt
+*.gci
+
+# Local files
+__pycache__/
+*.pyc
+.idea/
+.vs/
+.vscode/
+/*.bmp

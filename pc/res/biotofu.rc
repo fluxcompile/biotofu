@@ -1,0 +1,5 @@
+#include <winuser.h>
+
+/* Not ID 1: the toolchain already links a manifest for the program under that one. */
+#define CONTROLS_MANIFEST 2
+CONTROLS_MANIFEST RT_MANIFEST "biotofu.manifest"
